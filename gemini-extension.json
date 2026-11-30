@@ -1,0 +1,10 @@
+{
+  "name": "lianex",
+  "version": "1.0.0",
+  "description": "Compare prices on products sold in Australia (eBay Australia, Amazon, JB Hi-Fi and more) in one search. Free, no account, no API key.",
+  "mcpServers": {
+    "lianex": {
+      "httpUrl": "https://api.lianex.ai/api/public/mcp"
+    }
+  }
+}

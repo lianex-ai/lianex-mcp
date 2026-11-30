@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "lianex": {
+      "url": "https://api.lianex.ai/api/public/mcp"
+    }
+  }
+}
