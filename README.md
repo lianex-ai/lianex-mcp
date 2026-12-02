@@ -3,7 +3,7 @@
 Compare prices on products sold in Australia — eBay Australia, Amazon, JB Hi-Fi and [more](https://lianex.ai/stores) — in one search.
 
 Lianex helps Australian shoppers find the best price. Ask your AI assistant about a product and Lianex searches its
-catalogue of products sold in Australia, showing every seller's current price side by side, with a link to buy.
+catalogue of products sold in Australia, showing every seller's stored price side by side, with a link to buy.
 
 - Search products by name or description ("cordless vacuum under $400")
 - Browse shopping categories
